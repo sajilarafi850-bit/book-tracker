@@ -1,0 +1,19 @@
+[project]
+name = "book-tracker"
+version = "0.1.0"
+description = "FDE Week 7 assignment: track and report on book data scraped from books.toscrape.com."
+readme = "README.md"
+authors = [
+    { name = "Sajila Rafi", email = "sajila.rafi850@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
